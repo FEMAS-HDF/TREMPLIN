@@ -1,0 +1,4 @@
+## Sheet: Tableau de bord
+MSP	Commune	Département	Référente	Profil	Statut	Étape en cours	Avancement	Prochaine réunion	Commentaires
+MSP fictive A	Baron, Crémarest	Oise	Référente fictive	B — Guidance	En cours	Séance 2 — Diagnostic	35 %	15/01/2027	Commentaire fictif
+MSP fictive B	Exemple	Nord	Référente fictive	A — Autonome	En cours	Séance 4 — Organisation	70 %	22/01/2027	

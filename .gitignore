@@ -1,0 +1,7 @@
+# Jamais de vraies données dans le dépôt
+*.xlsx
+*.csv
+suivi-territoires-donnees.json
+equipes-projets.json
+simili-source.json
+.DS_Store
